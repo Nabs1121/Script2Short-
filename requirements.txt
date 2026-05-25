@@ -1,0 +1,21 @@
+certifi==2026.5.20
+cffi==2.0.0
+charset-normalizer==3.4.7
+decorator==5.3.1
+idna==3.16
+ImageIO==2.37.3
+imageio-ffmpeg==0.6.0
+moviepy==2.1.2
+mutagen==1.47.0
+numpy==2.2.6
+pillow==10.4.0
+proglog==0.1.12
+pycparser==3.0
+python-dotenv==1.1.1
+requests==2.32.5
+soundfile==0.13.1
+tqdm==4.67.3
+urllib3==2.7.0
+
+# Web UI
+flask==3.1.1
